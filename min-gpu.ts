@@ -1,3 +1,8 @@
+/*
+    This calculates the minimum number of GPUs required to run all tasks without overlap.
+    It's a brute force solution on purpose. 
+*/
+
 const startTimes = [1, 3, 3, 6];
 const endTimes = [3, 6, 6, 8];
 
